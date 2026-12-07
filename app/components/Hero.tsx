@@ -15,7 +15,7 @@ export default function Hero({ onRegister }: { onRegister: () => void }) {
         <span className="hero-tag">{college.name} · {college.city}</span>
         <h1>
           Heberite,<br />
-          <span>always a Heberite.</span>
+          <span> a Heberite.</span>
         </h1>
         <p>
           Since {college.established}, {college.name} has sent graduates into every field.
