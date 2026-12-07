@@ -19,7 +19,7 @@ export default function Hero({ onRegister }: { onRegister: () => void }) {
         </h1>
         <p>
           Since {college.established}, {college.name} has sent graduates into every field.
-          Find your batchmates, follow their careers and stay close to the campus that shaped you.
+          Find your batchmates, follow their careers and stay close to the campus that shaped US.
         </p>
         <div className="hero-buttons">
           <a href="#alumni" className="btn-gold">Find alumni</a>
