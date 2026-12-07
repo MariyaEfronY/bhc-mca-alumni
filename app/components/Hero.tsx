@@ -14,7 +14,7 @@ export default function Hero({ onRegister }: { onRegister: () => void }) {
       <div className="hero-content">
         <span className="hero-tag">{college.name} · {college.city}</span>
         <h1>
-          Once a Heberite,<br />
+          Heberite,<br />
           <span>always a Heberite.</span>
         </h1>
         <p>
